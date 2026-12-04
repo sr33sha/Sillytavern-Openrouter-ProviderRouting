@@ -107,9 +107,9 @@ const providerMap = {
     ],
 
     // Mimo
-    'xiaomi/mimo-v2.5-pro': [
+    'xiaomi/mimo-v2.6-pro': [
         'Xiaomi',
-        'Novita'
+        'DeepInfra'
     ]
 };
 
