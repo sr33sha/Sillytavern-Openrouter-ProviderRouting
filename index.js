@@ -65,7 +65,7 @@ const providerMap = {
         'SiliconFlow'
     ],
 
-    // Gemini
+        // Gemini
     'google/gemini-3.8-flash': [
         'Google'
     ],
@@ -76,6 +76,11 @@ const providerMap = {
 
     'google/gemini-4-argon': [
         'Google'
+    ],
+
+    'google/gemini-4-hydrogen': [
+        'Google',
+        'Google AI Studio'
     ],
 
     // Opus
