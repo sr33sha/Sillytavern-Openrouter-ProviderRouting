@@ -74,24 +74,12 @@ const providerMap = {
         'Google'
     ],
 
-    'google/gemini-4-argon': [
-        'Google'
-    ],
-
-    'google/gemini-4-hydrogen': [
-        'Google',
-        'Google AI Studio'
-    ],
-
-    'google/gemini-4-neon': [
-        'Google',
-        'Google AI Studio'
-    ],
-
-    'google/gemini-4-carbon': [
-        'Google',
-        'Google AI Studio'
-    ],
+    // Gemini 4 family: provider field stays empty (no pinning), like DeepSeek.
+    'google/gemini-4-argon': [],
+    'google/gemini-4-hydrogen': [],
+    'google/gemini-4-neon': [],
+    'google/gemini-4-carbon': [],
+    'google/gemini-4-helium': [],
 
     // Opus
     'anthropic/claude-opus-4.6': [
@@ -154,11 +142,16 @@ eventSource.on(
     }
 );
 
-// Allow fallback providers - only these three, nothing else.
+// Allow fallback providers - only these models, nothing else.
 const freeRoutingModels = new Set([
     'deepseek/deepseek-v3.2',
     'deepseek/deepseek-v4.1-flash',
     'deepseek/deepseek-v4-pro-0813',
+    'google/gemini-4-argon',
+    'google/gemini-4-hydrogen',
+    'google/gemini-4-neon',
+    'google/gemini-4-carbon',
+    'google/gemini-4-helium',
 ]);
 
 eventSource.on(
