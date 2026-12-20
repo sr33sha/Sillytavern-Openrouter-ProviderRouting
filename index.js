@@ -79,7 +79,7 @@ const providerMap = {
     'google/gemini-4-hydrogen': [],
     'google/gemini-4-neon': [],
     'google/gemini-4-carbon': [],
-    'google/gemini-4-helium': [],
+    'google/gemini-helium': [],
 
     // Opus
     'anthropic/claude-opus-4.6': [
@@ -151,7 +151,7 @@ const freeRoutingModels = new Set([
     'google/gemini-4-hydrogen',
     'google/gemini-4-neon',
     'google/gemini-4-carbon',
-    'google/gemini-4-helium',
+    'google/gemini-helium',
 ]);
 
 eventSource.on(
